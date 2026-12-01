@@ -166,7 +166,7 @@ catalog:
   dompurify: 3.4.17
   escape-html: 1.0.3
   execa: 9.6.1
-  glob: 13.0.6
+  glob: 14.0.6
   global: 4.4.0
   history: 4.10.1
   immutable: 4.3.8
