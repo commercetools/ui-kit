@@ -1,5 +1,7 @@
 # @commercetools-uikit/i18n
 
+## 20.6.9
+
 ## 20.6.8
 
 ## 20.6.7

@@ -1,5 +1,19 @@
 # @commercetools-uikit/buttons
 
+## 20.6.9
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-uikit/design-system@20.6.9
+  - @commercetools-uikit/accessible-button@20.6.9
+  - @commercetools-uikit/flat-button@20.6.9
+  - @commercetools-uikit/icon-button@20.6.9
+  - @commercetools-uikit/link-button@20.6.9
+  - @commercetools-uikit/primary-button@20.6.9
+  - @commercetools-uikit/secondary-button@20.6.9
+  - @commercetools-uikit/secondary-icon-button@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes

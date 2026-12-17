@@ -1,5 +1,7 @@
 # @commercetools-uikit/utils
 
+## 20.6.9
+
 ## 20.6.8
 
 ## 20.6.7

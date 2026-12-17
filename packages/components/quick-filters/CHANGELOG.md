@@ -1,5 +1,13 @@
 # @commercetools-uikit/quick-filters
 
+## 20.6.9
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-uikit/design-system@20.6.9
+  - @commercetools-uikit/tag@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes

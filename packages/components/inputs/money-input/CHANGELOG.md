@@ -1,5 +1,21 @@
 # @commercetools-uikit/money-input
 
+## 20.6.9
+
+### Patch Changes
+
+- [#3319](https://github.com/commercetools/ui-kit/pull/3319) [`da0efab`](https://github.com/commercetools/ui-kit/commit/da0efab26dc364965677af3a3e6e4dbb35f790e8) Thanks [@nima-ct](https://github.com/nima-ct)! - Add the `MRU` (Mauritanian ouguiya) and `VES` (Venezuelan bolívar soberano) currencies to the supported currencies. Previously, parsing a money value for a project with either currency threw `Cannot read properties of undefined (reading 'fractionDigits')`.
+
+- Updated dependencies []:
+  - @commercetools-uikit/design-system@20.6.9
+  - @commercetools-uikit/constraints@20.6.9
+  - @commercetools-uikit/icons@20.6.9
+  - @commercetools-uikit/input-utils@20.6.9
+  - @commercetools-uikit/select-utils@20.6.9
+  - @commercetools-uikit/tooltip@20.6.9
+  - @commercetools-uikit/hooks@20.6.9
+  - @commercetools-uikit/utils@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes

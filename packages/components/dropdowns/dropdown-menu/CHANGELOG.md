@@ -1,5 +1,19 @@
 # @commercetools-uikit/dropdown-menu
 
+## 20.6.9
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-uikit/design-system@20.6.9
+  - @commercetools-uikit/accessible-button@20.6.9
+  - @commercetools-uikit/secondary-button@20.6.9
+  - @commercetools-uikit/constraints@20.6.9
+  - @commercetools-uikit/spacings-inline@20.6.9
+  - @commercetools-uikit/spacings-stack@20.6.9
+  - @commercetools-uikit/hooks@20.6.9
+  - @commercetools-uikit/utils@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes
