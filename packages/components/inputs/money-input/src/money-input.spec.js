@@ -252,6 +252,24 @@ describe('MoneyInput.parseMoneyValue', () => {
       });
     });
   });
+  describe.each(['MRU', 'VES'])(
+    'when called with a %s value',
+    (currencyCode) => {
+      it('should parse it with 2 fraction digits instead of throwing', () => {
+        expect(
+          MoneyInput.parseMoneyValue(
+            {
+              type: 'centPrecision',
+              currencyCode,
+              centAmount: 1250,
+              fractionDigits: 2,
+            },
+            'en'
+          )
+        ).toEqual({ currencyCode, amount: '12.50' });
+      });
+    }
+  );
   describe('when called with a value missing currencyCode', () => {
     it('should throw', () => {
       expect(() =>
