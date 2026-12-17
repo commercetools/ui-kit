@@ -1,5 +1,14 @@
 # @commercetools-uikit/view-switcher
 
+## 20.6.9
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-uikit/design-system@20.6.9
+  - @commercetools-uikit/accessible-button@20.6.9
+  - @commercetools-uikit/utils@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes

@@ -1,5 +1,19 @@
 # @commercetools-uikit/money-field
 
+## 20.6.9
+
+### Patch Changes
+
+- Updated dependencies [[`da0efab`](https://github.com/commercetools/ui-kit/commit/da0efab26dc364965677af3a3e6e4dbb35f790e8)]:
+  - @commercetools-uikit/money-input@20.6.9
+  - @commercetools-uikit/design-system@20.6.9
+  - @commercetools-uikit/constraints@20.6.9
+  - @commercetools-uikit/field-errors@20.6.9
+  - @commercetools-uikit/field-label@20.6.9
+  - @commercetools-uikit/field-warnings@20.6.9
+  - @commercetools-uikit/utils@20.6.9
+  - @commercetools-uikit/spacings@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes

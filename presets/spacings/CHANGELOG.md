@@ -1,5 +1,15 @@
 # @commercetools-uikit/spacings
 
+## 20.6.9
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @commercetools-uikit/spacings-inline@20.6.9
+  - @commercetools-uikit/spacings-inset@20.6.9
+  - @commercetools-uikit/spacings-inset-squish@20.6.9
+  - @commercetools-uikit/spacings-stack@20.6.9
+
 ## 20.6.8
 
 ### Patch Changes
