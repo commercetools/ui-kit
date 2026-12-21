@@ -1,5 +1,4 @@
 {
-  "enableAllProjectMcpServers": true,
   "hooks": {
     "SessionStart": [
       {
